@@ -2,50 +2,268 @@
 window.ADVENT = {
     days: {
 
-        // DÍA 1 - BRAWL PASS
+        // DÍA 1
         1: {
             prize: "1 Brawl Pass",
             youtube: "",
             tiktok: "",
+            instagram: "",
             question: "",
-            winner: ""
+            winner: "",
+            winnerCount: 1
         },
 
-        // DÍA 2 - CORDELIUS
+        // DÍA 2
         2: {
             prize: "Skin Cordelius Mente de Esporas",
             youtube: "",
-tiktok: "",
-instagram: "",
-            winner: ""
+            tiktok: "",
+            instagram: "",
+            question: "",
+            winner: "",
+            winnerCount: 1
         },
 
-        // DÍA 3 - GIGI OTOÑAL
+        // DÍA 3
         3: {
             prize: "Skin Gigi Otoñal",
             youtube: "",
             tiktok: "",
+            instagram: "",
             question: "",
-            winner: ""
+            winner: "",
+            winnerCount: 1
         },
 
-        // DÍA 4 - DROPS CAÓTICOS
+        // DÍA 4
         4: {
-            prize: "3 Starr Drops caóticos",
+            prize: "3 Drops Caóticos",
             youtube: "",
             tiktok: "",
+            instagram: "",
             question: "",
             winner: "",
             winnerCount: 3
         },
 
-        // DÍA 5 - GIGI
+        // DÍA 5
         5: {
-            prize: "Skin Gigi",
+            prize: "Skin Cordelius Mente de Esporas",
             youtube: "",
             tiktok: "",
+            instagram: "",
             question: "",
-            winner: ""
+            winner: "",
+            winnerCount: 1
+        },
+
+        // DÍA 6
+        6: {
+            prize: "3 Drops Caóticos",
+            youtube: "",
+            tiktok: "",
+            instagram: "",
+            question: "",
+            winner: "",
+            winnerCount: 2
+        },
+
+        // DÍA 7
+        7: {
+            prize: "Skin Gigi Otoñal",
+            youtube: "",
+            tiktok: "",
+            instagram: "",
+            question: "",
+            winner: "",
+            winnerCount: 1
+        },
+
+        // DÍA 8
+        8: {
+            prize: "1 Brawl Pass",
+            youtube: "",
+            tiktok: "",
+            instagram: "",
+            question: "",
+            winner: "",
+            winnerCount: 1
+        },
+
+        // DÍA 9
+        9: {
+            prize: "3 Drops Caóticos",
+            youtube: "",
+            tiktok: "",
+            instagram: "",
+            question: "",
+            winner: "",
+            winnerCount: 4
+        },
+
+        // DÍA 10
+        10: {
+            prize: "Skin Cordelius Mente de Esporas",
+            youtube: "",
+            tiktok: "",
+            instagram: "",
+            question: "",
+            winner: "",
+            winnerCount: 1
+        },
+
+        // DÍA 11
+        11: {
+            prize: "Skin Gigi Otoñal",
+            youtube: "",
+            tiktok: "",
+            instagram: "",
+            question: "",
+            winner: "",
+            winnerCount: 1
+        },
+
+        // DÍA 12
+        12: {
+            prize: "",
+            youtube: "",
+            tiktok: "",
+            instagram: "",
+            question: "",
+            winner: "",
+            winnerCount: 1
+        },
+
+        // DÍA 13
+        13: {
+            prize: "",
+            youtube: "",
+            tiktok: "",
+            instagram: "",
+            question: "",
+            winner: "",
+            winnerCount: 1
+        },
+
+        // DÍA 14
+        14: {
+            prize: "",
+            youtube: "",
+            tiktok: "",
+            instagram: "",
+            question: "",
+            winner: "",
+            winnerCount: 1
+        },
+
+        // DÍA 15
+        15: {
+            prize: "",
+            youtube: "",
+            tiktok: "",
+            instagram: "",
+            question: "",
+            winner: "",
+            winnerCount: 1
+        },
+
+        // DÍA 16
+        16: {
+            prize: "",
+            youtube: "",
+            tiktok: "",
+            instagram: "",
+            question: "",
+            winner: "",
+            winnerCount: 1
+        },
+
+        // DÍA 17
+        17: {
+            prize: "",
+            youtube: "",
+            tiktok: "",
+            instagram: "",
+            question: "",
+            winner: "",
+            winnerCount: 1
+        },
+
+        // DÍA 18
+        18: {
+            prize: "",
+            youtube: "",
+            tiktok: "",
+            instagram: "",
+            question: "",
+            winner: "",
+            winnerCount: 1
+        },
+
+        // DÍA 19
+        19: {
+            prize: "",
+            youtube: "",
+            tiktok: "",
+            instagram: "",
+            question: "",
+            winner: "",
+            winnerCount: 1
+        },
+
+        // DÍA 20
+        20: {
+            prize: "",
+            youtube: "",
+            tiktok: "",
+            instagram: "",
+            question: "",
+            winner: "",
+            winnerCount: 1
+        },
+
+        // DÍA 21
+        21: {
+            prize: "",
+            youtube: "",
+            tiktok: "",
+            instagram: "",
+            question: "",
+            winner: "",
+            winnerCount: 1
+        },
+
+        // DÍA 22
+        22: {
+            prize: "",
+            youtube: "",
+            tiktok: "",
+            instagram: "",
+            question: "",
+            winner: "",
+            winnerCount: 1
+        },
+
+        // DÍA 23
+        23: {
+            prize: "",
+            youtube: "",
+            tiktok: "",
+            instagram: "",
+            question: "",
+            winner: "",
+            winnerCount: 1
+        },
+
+        // DÍA 24
+        24: {
+            prize: "",
+            youtube: "",
+            tiktok: "",
+            instagram: "",
+            question: "",
+            winner: "",
+            winnerCount: 1
         }
 
     }
