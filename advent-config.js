@@ -2,16 +2,16 @@
 window.ADVENT = {
     days: {
 
-        // DÍA 1
-        1: {
-            prize: "1 Brawl Pass",
-            youtube: "",
-            tiktok: "",
-            instagram: "",
-            question: "",
-            winner: "",
-            winnerCount: 1
-        },
+     // DÍA 1
+1: {
+    prize: "1 Brawl Pass",
+    youtube: "https://youtube.com/shorts/X02FwhjIWGM?is=o4cMhgDnvogDyaBf",
+    tiktok: "https://vm.tiktok.com/ZN89nekLU/",
+    instagram: "https://www.instagram.com/reel/Dga16tDxtcG/?evlk=M2Y3MWRjM3BkaWVl",
+    question: "",
+    winner: "",
+    winnerCount: 1
+},
 
         // DÍA 2
         2: {
