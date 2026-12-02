@@ -37,7 +37,7 @@ window.ADVENT = {
 
         // DÍA 4
         4: {
-            prize: "3 Drops Caóticos",
+            prize: "3 Drops Caóticos por ganador",
             youtube: "",
             tiktok: "",
             instagram: "",
@@ -59,7 +59,7 @@ window.ADVENT = {
 
         // DÍA 6
         6: {
-            prize: "3 Drops Caóticos",
+            prize: "3 Drops Caóticos por ganador",
             youtube: "",
             tiktok: "",
             instagram: "",
@@ -92,7 +92,7 @@ window.ADVENT = {
 
         // DÍA 9
         9: {
-            prize: "3 Drops Caóticos",
+            prize: "3 Drops Caóticos por ganador",
             youtube: "",
             tiktok: "",
             instagram: "",
