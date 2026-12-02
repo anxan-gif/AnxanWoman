@@ -15,8 +15,8 @@ window.ADVENT = {
         2: {
             prize: "Skin Cordelius Mente de Esporas",
             youtube: "",
-            tiktok: "",
-            question: "",
+tiktok: "",
+instagram: "",
             winner: ""
         },
 
