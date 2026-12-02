@@ -516,9 +516,11 @@ function validLink(value, platform) {
 
         const url = new URL(value);
 
-        const allowed = platform === "youtube"
-            ? ["youtube.com", "youtu.be"]
-            : ["tiktok.com"];
+       const allowed = platform === "youtube"
+    ? ["youtube.com", "youtu.be"]
+    : platform === "instagram"
+        ? ["instagram.com"]
+        : ["tiktok.com"];
 
         const host = url.hostname.toLowerCase();
 
@@ -797,16 +799,22 @@ function renderModal(day) {
         </div>
 
         ${socialLink(
-            data.youtube,
-            "youtube",
-            "▶ Participar en YouTube"
-        )}
+    data.youtube,
+    "youtube",
+    "▶ Participar en YouTube"
+)}
 
-        ${socialLink(
-            data.tiktok,
-            "tiktok",
-            "♫ Participar en TikTok"
-        )}
+${socialLink(
+    data.tiktok,
+    "tiktok",
+    "♫ Participar en TikTok"
+)}
+
+${socialLink(
+    data.instagram,
+    "instagram",
+    "📷 Participar en Instagram"
+)}
 
         <p>
             <a href="bases-advent.html"
