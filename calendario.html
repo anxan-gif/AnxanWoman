@@ -755,16 +755,33 @@ function renderModal(day) {
 
             <p>Este sorteo ha finalizado.</p>
 
-            <div class="winner">
-                🏆 ${data.winnerCount > 1
-                    ? "GANADORES"
-                    : "GANADOR"}
+          <div class="winner">
+    🏆 ${data.winnerCount > 1
+        ? "GANADORES"
+        : "GANADOR"}
 
-                <p>
-                    ${safe(data.winner ||
-                        "Pendiente de anunciar")}
-                </p>
-            </div>
+    <p>
+        ${safe(data.winner ||
+            "Pendiente de anunciar")}
+    </p>
+
+    ${data.winner ? `
+        <div style="
+            background: #ffd45a;
+            color: #553000;
+            padding: 12px;
+            border-radius: 10px;
+            margin-top: 15px;
+            font-weight: 600;
+        ">
+            ⏳ Tienes 48 horas desde el anuncio
+            oficial para reclamar tu premio.
+            <br><br>
+            Contacta con AnxanWoman a través
+            de sus redes sociales oficiales.
+        </div>
+    ` : ""}
+</div>
         `;
 
         return;
