@@ -9,7 +9,7 @@ window.ADVENT = {
     tiktok: "https://vm.tiktok.com/ZN89nekLU/",
     instagram: "https://www.instagram.com/reel/Dga16tDxtcG/?evlk=M2Y3MWRjM3BkaWVl",
     question: "",
-    winner: "@zairethdanielagomezmojica5346",
+    winner: "@zairethdanielagomezmojica5346 (Youtube)",
     winnerCount: 1
 },
 
@@ -20,7 +20,7 @@ window.ADVENT = {
     tiktok: "https://vm.tiktok.com/ZN8xeJk3p/",
     instagram: "",
     question: "",
-    winner: "",
+    winner: "@george_20710(TikTok)",
     winnerCount: 1
 },
 
@@ -31,7 +31,7 @@ window.ADVENT = {
             tiktok: "",
             instagram: "",
             question: "",
-            winner: "",
+            winner: "@guillermo.ocampo66 (TikTok)",
             winnerCount: 1
         },
 
