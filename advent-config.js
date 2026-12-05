@@ -42,7 +42,9 @@ window.ADVENT = {
             tiktok: "https://www.tiktok.com/@anxanwoman/video/7715479847551700246?is_from_webapp=1&sender_device=pc&web_id=7489825362982880790",
             instagram: "https://www.instagram.com/reel/DgiEC_IMHeG/?utm_source=ig_web_copy_link&bqrl=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
             question: "",
-            winner: "",
+            winner: "🏆 1. @elpapuYT360 (YouTube): "El mio bibi y lo tengo a 650 copas…"
+🏆 2. @andreariquelme693 (YouTube): "Mi main es piper"
+🏆 3. @RodrigoCarbajal-c9d (YouTube): "Mi main es edgar"",
             winnerCount: 3
         },
 
