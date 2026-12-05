@@ -50,8 +50,8 @@ window.ADVENT = {
 
         // DÍA 5
         5: {
-            prize: "Skin Cordelius Mente de Esporas",
-            youtube: "",
+            prize: "BrawlPass",
+            youtube: "https://youtube.com/shorts/-jaj6aGF9jc?si=5N9SNwyEx-kISCM2",
             tiktok: "",
             instagram: "",
             question: "",
