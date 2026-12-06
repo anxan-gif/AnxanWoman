@@ -8,7 +8,64 @@
 <title>ANXAN ADVENT 2026 | AnxanWoman</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+/* TARJETAS DE GANADORES */
 
+.winners-list {
+    display: grid;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.winner-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #0e3027;
+    border: 1px solid #39d89f66;
+    border-radius: 12px;
+    padding: 14px;
+    text-align: left;
+}
+
+.winner-trophy {
+    font-size: 32px;
+}
+
+.winner-info {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.winner-number {
+    color: #ffd45a;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.winner-name {
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+    margin: 4px 0;
+}
+
+.winner-platform {
+    font-size: 14px;
+    color: #c8eaff;
+}
+
+.winner-platform.youtube-name {
+    color: #ff6666;
+}
+
+.winner-platform.tiktok-name {
+    color: #25f4ee;
+}
+
+.winner-platform.instagram-name {
+    color: #ff80bd;
+}
 <style>
 
 * {
@@ -704,7 +761,70 @@ function updateToday() {
 function openDay(day) {
 
     selectedDay = day;
+function renderWinners(value) {
 
+    if (!value) {
+        return "<p>Pendiente de anunciar</p>";
+    }
+
+    const winners = value
+        .split(/\n+/)
+        .map(line => line.trim())
+        .filter(Boolean);
+
+    return `
+        <div class="winners-list">
+
+            ${winners.map((line, index) => {
+
+                const nameMatch = line.match(/@[\w.\-]+/);
+
+                const platformMatch = line.match(
+                    /\((YouTube|TikTok|Instagram)\)/i
+                );
+
+                const name = nameMatch
+                    ? nameMatch[0]
+                    : line;
+
+                const platform = platformMatch
+                    ? platformMatch[1]
+                    : "";
+
+                const platformClass =
+                    platform.toLowerCase() + "-name";
+
+                return `
+                    <div class="winner-card">
+
+                        <div class="winner-trophy">
+                            🏆
+                        </div>
+
+                        <div class="winner-info">
+
+                            <div class="winner-number">
+                                GANADOR ${index + 1}
+                            </div>
+
+                            <div class="winner-name">
+                                ${safe(name)}
+                            </div>
+
+                            <div class="winner-platform ${platformClass}">
+                                ${safe(platform)}
+                            </div>
+
+                        </div>
+
+                    </div>
+                `;
+
+            }).join("")}
+
+        </div>
+    `;
+}
     renderModal(day);
 
     document.getElementById("modal")
