@@ -55,19 +55,19 @@ window.ADVENT = {
             tiktok: "",
             instagram: "",
             question: "",
-            winner: "",
+            winner: "@yuniorgamer66 (TikTok)",
             winnerCount: 1
         },
 
         // DÍA 6
         6: {
-            prize: "3 Drops Caóticos por ganador",
-            youtube: "",
-            tiktok: "",
-            instagram: "",
+            prize: "Cordelius Mente de Esporas",
+            youtube: "https://youtube.com/shorts/3ruhsVOWOKQ?si=Mu1bVFS0Zx1rkjwP",
+            tiktok: "https://www.tiktok.com/@anxanwoman/video/7716222447900527894?is_from_webapp=1&sender_device=pc&web_id=7489825362982880790",
+            instagram: "https://www.instagram.com/reel/DgnQQjNs5mE/?utm_source=ig_web_copy_link&evlk=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
             question: "",
             winner: "",
-            winnerCount: 2
+            winnerCount: 1
         },
 
         // DÍA 7
