@@ -84,9 +84,9 @@ window.ADVENT = {
         // DÍA 8
         8: {
             prize: "3 Drops Caóticos + PIN Exclusivo",
-            youtube: "",
-            tiktok: "",
-            instagram: "",
+            youtube: "https://youtube.com/shorts/o0QrLXZbO2c?is=qkegiP8IkPrev6Nr",
+            tiktok: "https://vm.tiktok.com/ZN8QEbGCw/",
+            instagram: "https://www.instagram.com/reel/Dgs_KsgoUDt/?jplx=MWN5cGYyNzB4ZzhvZg==",
             question: "",
             winner: "",
             winnerCount: 1
