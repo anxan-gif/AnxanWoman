@@ -95,9 +95,9 @@ window.ADVENT = {
         // DÍA 9
         9: {
             prize: "Skin Cordelius Mente de esporas",
-            youtube: "",
-            tiktok: "",
-            instagram: "",
+            youtube: "https://youtube.com/shorts/bih3c_RcH1E?feature=share",
+            tiktok: "https://www.tiktok.com/@anxanwoman/video/7717338478823984406?is_from_webapp=1&sender_device=pc",
+            instagram: "https://www.instagram.com/reel/Dgu-zwFszmE/?utm_source=ig_web_copy_link&gwpx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
             question: "",
             winner: "",
             winnerCount: 4
