@@ -66,7 +66,7 @@ window.ADVENT = {
             tiktok: "https://www.tiktok.com/@anxanwoman/video/7716222447900527894?is_from_webapp=1&sender_device=pc&web_id=7489825362982880790",
             instagram: "https://www.instagram.com/reel/DgnQQjNs5mE/?utm_source=ig_web_copy_link&evlk=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
             question: "",
-            winner: "",
+            winner: "'@kerrycaberga1242 (Youtube)",
             winnerCount: 1
         },
 
@@ -77,13 +77,13 @@ window.ADVENT = {
             tiktok: "",
             instagram: "",
             question: "",
-            winner: "",
+            winner: "@darkingwant2 (TikTok)",
             winnerCount: 1
         },
 
         // DÍA 8
         8: {
-            prize: "1 Brawl Pass",
+            prize: "3 Drops Caóticos + PIN Exclusivo",
             youtube: "",
             tiktok: "",
             instagram: "",
@@ -94,7 +94,7 @@ window.ADVENT = {
 
         // DÍA 9
         9: {
-            prize: "3 Drops Caóticos por ganador",
+            prize: "Skin Cordelius Mente de esporas",
             youtube: "",
             tiktok: "",
             instagram: "",
@@ -105,7 +105,7 @@ window.ADVENT = {
 
         // DÍA 10
         10: {
-            prize: "Skin Cordelius Mente de Esporas",
+            prize: "Brawl Pass",
             youtube: "",
             tiktok: "",
             instagram: "",
