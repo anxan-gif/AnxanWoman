@@ -88,7 +88,7 @@ window.ADVENT = {
             tiktok: "https://vm.tiktok.com/ZN8QEbGCw/",
             instagram: "https://www.instagram.com/reel/Dgs_KsgoUDt/?jplx=MWN5cGYyNzB4ZzhvZg==",
             question: "",
-            winner: "",
+            winner: "alexander_ssg0 (TikTok)",
             winnerCount: 1
         },
 
