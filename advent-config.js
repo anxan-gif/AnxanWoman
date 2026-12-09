@@ -100,7 +100,7 @@ window.ADVENT = {
             instagram: "https://www.instagram.com/reel/Dgu-zwFszmE/?utm_source=ig_web_copy_link&gwpx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
             question: "",
             winner: "",
-            winnerCount: 4
+            winnerCount: 2
         },
 
         // DÍA 10
