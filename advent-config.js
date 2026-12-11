@@ -110,15 +110,15 @@ window.ADVENT = {
             tiktok: "",
             instagram: "",
             question: "",
-            winner: "",
+            winner: "@Norberto-c8m (YouTube)",
             winnerCount: 1
         },
 
         // DÍA 11
         11: {
             prize: "Skin Gigi Otoñal",
-            youtube: "",
-            tiktok: "",
+            youtube: "https://youtube.com/shorts/H0WLu0iZYKM",
+            tiktok: "https://www.tiktok.com/@anxanwoman/video/7718044221390834966?is_from_webapp=1&sender_device=pc&web_id=7489825362982880790",
             instagram: "",
             question: "",
             winner: "",
