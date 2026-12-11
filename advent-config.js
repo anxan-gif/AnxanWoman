@@ -99,8 +99,8 @@ window.ADVENT = {
             tiktok: "https://www.tiktok.com/@anxanwoman/video/7717338478823984406?is_from_webapp=1&sender_device=pc",
             instagram: "https://www.instagram.com/reel/Dgu-zwFszmE/?utm_source=ig_web_copy_link&gwpx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
             question: "",
-            winner: "",
-            winnerCount: 2
+            winner: "'@AdrianEftimie-c5o (YouTube)",
+            winnerCount: 1
         },
 
         // DÍA 10
@@ -119,7 +119,7 @@ window.ADVENT = {
             prize: "Skin Gigi Otoñal",
             youtube: "https://youtube.com/shorts/H0WLu0iZYKM",
             tiktok: "https://www.tiktok.com/@anxanwoman/video/7718044221390834966?is_from_webapp=1&sender_device=pc&web_id=7489825362982880790",
-            instagram: "",
+            instagram: "https://www.instagram.com/share/FTp0ZJc29",
             question: "",
             winner: "",
             winnerCount: 1
