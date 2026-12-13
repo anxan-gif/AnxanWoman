@@ -149,18 +149,18 @@ window.ADVENT = {
 
         // DÍA 14
         14: {
-            prize: "",
+            prize: "5 Starr Drops Raros",
             youtube: "",
             tiktok: "",
             instagram: "",
             question: "",
             winner: "",
-            winnerCount: 1
+            winnerCount: 2
         },
 
         // DÍA 15
         15: {
-            prize: "",
+            prize: "BrawlPass",
             youtube: "",
             tiktok: "",
             instagram: "",
@@ -171,7 +171,7 @@ window.ADVENT = {
 
         // DÍA 16
         16: {
-            prize: "",
+            prize: "Skin Gigi Otoñal",
             youtube: "",
             tiktok: "",
             instagram: "",
@@ -182,18 +182,18 @@ window.ADVENT = {
 
         // DÍA 17
         17: {
-            prize: "",
+            prize: "3 Drops Caóticos",
             youtube: "",
             tiktok: "",
             instagram: "",
             question: "",
             winner: "",
-            winnerCount: 1
+            winnerCount: 2
         },
 
         // DÍA 18
         18: {
-            prize: "",
+            prize: "Skin Gigi Otoñal",
             youtube: "",
             tiktok: "",
             instagram: "",
@@ -204,18 +204,18 @@ window.ADVENT = {
 
         // DÍA 19
         19: {
-            prize: "",
+            prize: "3 Drops Caóticos",
             youtube: "",
             tiktok: "",
             instagram: "",
             question: "",
             winner: "",
-            winnerCount: 1
+            winnerCount: 2
         },
 
         // DÍA 20
         20: {
-            prize: "",
+            prize: "BrawlPass",
             youtube: "",
             tiktok: "",
             instagram: "",
@@ -226,7 +226,7 @@ window.ADVENT = {
 
         // DÍA 21
         21: {
-            prize: "",
+            prize: "Skin Gigi Otoñal",
             youtube: "",
             tiktok: "",
             instagram: "",
@@ -237,7 +237,7 @@ window.ADVENT = {
 
         // DÍA 22
         22: {
-            prize: "",
+            prize: "3 Drops Caóticos",
             youtube: "",
             tiktok: "",
             instagram: "",
@@ -248,7 +248,7 @@ window.ADVENT = {
 
         // DÍA 23
         23: {
-            prize: "",
+            prize: "Skin Gigi Otoñal",
             youtube: "",
             tiktok: "",
             instagram: "",
@@ -259,7 +259,7 @@ window.ADVENT = {
 
         // DÍA 24
         24: {
-            prize: "",
+            prize: "BrawlPassPlus",
             youtube: "",
             tiktok: "",
             instagram: "",
