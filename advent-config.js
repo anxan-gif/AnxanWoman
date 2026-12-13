@@ -121,29 +121,29 @@ window.ADVENT = {
             tiktok: "https://www.tiktok.com/@anxanwoman/video/7718044221390834966?is_from_webapp=1&sender_device=pc&web_id=7489825362982880790",
             instagram: "https://www.instagram.com/share/FTp0ZJc29",
             question: "",
-            winner: "",
+            winner: "@stephen_582 (TikTok)",
             winnerCount: 1
         },
 
         // DÍA 12
         12: {
-            prize: "",
+            prize: "Skin Cordelius Mente de Esporas",
             youtube: "",
             tiktok: "",
             instagram: "",
             question: "",
-            winner: "",
+            winner: "@MarceBogadoXD (YouTube)",
             winnerCount: 1
         },
 
         // DÍA 13
         13: {
-            prize: "",
+            prize: "Skin Cordelius Mente de Esporas",
             youtube: "",
             tiktok: "",
             instagram: "",
             question: "",
-            winner: "",
+            winner: "edgarinofilipino (Twitch)",
             winnerCount: 1
         },
 
