@@ -143,7 +143,7 @@ window.ADVENT = {
             youtube: "",
             tiktok: "",
             instagram: "",
-            question: "",
+            question: "Sorteo en directo",
             winner: "edgarinofilipino (Twitch)",
             winnerCount: 1
         },
@@ -151,10 +151,10 @@ window.ADVENT = {
         // DÍA 14
         14: {
             prize: "5 Starr Drops Raros",
-            youtube: "",
-            tiktok: "",
-            instagram: "",
-            question: "",
+            youtube: "https://youtube.com/shorts/EIKULlFwb34?feature=share",
+            tiktok: "https://www.tiktok.com/@anxanwoman/video/7719199694554991894?is_from_webapp=1&sender_device=pc&web_id=7489825362982880790",
+            instagram: "https://www.instagram.com/share/FOOzAY7dT",
+            question: "¿Qué es lo más raro que te ha salido en un Drop?",
             winner: "",
             winnerCount: 2
         },
