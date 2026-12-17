@@ -155,28 +155,28 @@ window.ADVENT = {
             tiktok: "https://www.tiktok.com/@anxanwoman/video/7719199694554991894?is_from_webapp=1&sender_device=pc&web_id=7489825362982880790",
             instagram: "https://www.instagram.com/share/FOOzAY7dT",
             question: "¿Qué es lo más raro que te ha salido en un Drop?",
-            winner: "",
+            winner: "@Julio-q8x6k (YouTube) y @rafax3952 (TikTok)",
             winnerCount: 2
         },
 
         // DÍA 15
         15: {
             prize: "BrawlPass",
-            youtube: "",
-            tiktok: "",
+            youtube: "https://youtube.com/shorts/y0VblhYpdbs",
+            tiktok: "https://www.tiktok.com/@anxanwoman/video/7719211981160467734",
             instagram: "",
-            question: "",
-            winner: "",
+            question: "¿Qué brawler nerfearías?",
+            winner: "@adelaagueroiglesias1619 (YouTube)",
             winnerCount: 1
         },
 
         // DÍA 16
         16: {
             prize: "Skin Gigi Otoñal",
-            youtube: "",
-            tiktok: "",
+            youtube: "https://youtube.com/shorts/whS4bsFsv6I",
+            tiktok: "https://www.tiktok.com/@anxanwoman/video/7719936722720541974",
             instagram: "",
-            question: "",
+            question: "¿Cuál es tu mayor racha en Brawl Stars?",
             winner: "",
             winnerCount: 1
         },
