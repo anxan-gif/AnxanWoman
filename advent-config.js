@@ -177,7 +177,7 @@ window.ADVENT = {
             tiktok: "https://www.tiktok.com/@anxanwoman/video/7719936722720541974",
             instagram: "",
             question: "¿Cuál es tu mayor racha en Brawl Stars?",
-            winner: "",
+            winner: "@Maleta083 (YouTube)",
             winnerCount: 1
         },
 
@@ -188,7 +188,7 @@ window.ADVENT = {
             tiktok: "",
             instagram: "",
             question: "",
-            winner: "",
+            winner: "@franmorales-c7e (YouTube) y @cmaleon74 (TikTok)",
             winnerCount: 2
         },
 
