@@ -199,7 +199,7 @@ window.ADVENT = {
             tiktok: "",
             instagram: "",
             question: "",
-            winner: "",
+            winner: "	carloscampos7936 (Youtube)",
             winnerCount: 1
         },
 
