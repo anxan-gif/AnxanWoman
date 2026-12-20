@@ -203,24 +203,24 @@ window.ADVENT = {
             winnerCount: 1
         },
 
-        // DÍA 19
+         // DÍA 19
         19: {
             prize: "3 Drops Caóticos",
-            youtube: "",
-            tiktok: "",
+            youtube: "https://youtube.com/shorts/atEDKNV-HhI",
+            tiktok: "https://www.tiktok.com/@anxanwoman/video/7721043372659592470",
             instagram: "",
-            question: "",
-            winner: "",
+            question: "¿Cuál es tu brawler favorito?",
+            winner: "@DHC_RANDOM (YouTube) y @erici244 (TikTok)",
             winnerCount: 2
         },
 
         // DÍA 20
         20: {
             prize: "BrawlPass",
-            youtube: "",
-            tiktok: "",
+            youtube: "https://youtube.com/shorts/ODFUmdq1q_g?si=atA5kV4cvL0yk2bm",
+            tiktok: "https://www.tiktok.com/@anxanwoman/video/7721429871896874262?is_from_webapp=1&sender_device=pc&web_id=7489825362982880790",
             instagram: "",
-            question: "",
+            question: "¿qué Brawler eliminarías del juego?",
             winner: "",
             winnerCount: 1
         },
