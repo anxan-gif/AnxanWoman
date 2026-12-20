@@ -219,7 +219,7 @@ window.ADVENT = {
             prize: "BrawlPass",
             youtube: "https://youtube.com/shorts/ODFUmdq1q_g?si=atA5kV4cvL0yk2bm",
             tiktok: "https://www.tiktok.com/@anxanwoman/video/7721429871896874262?is_from_webapp=1&sender_device=pc&web_id=7489825362982880790",
-            instagram: "",
+            instagram: "https://www.instagram.com/share/IHGS3LsUd",
             question: "¿qué Brawler eliminarías del juego?",
             winner: "",
             winnerCount: 1
