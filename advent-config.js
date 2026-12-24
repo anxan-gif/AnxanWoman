@@ -221,7 +221,7 @@ window.ADVENT = {
             tiktok: "https://www.tiktok.com/@anxanwoman/video/7721429871896874262?is_from_webapp=1&sender_device=pc&web_id=7489825362982880790",
             instagram: "https://www.instagram.com/share/IHGS3LsUd",
             question: "¿qué Brawler eliminarías del juego?",
-            winner: "",
+            winner: "'@MarioSali-m4w (YouTube)",
             winnerCount: 1
         },
 
@@ -232,7 +232,7 @@ window.ADVENT = {
             tiktok: "",
             instagram: "",
             question: "",
-            winner: "",
+            winner: "'@el.gato.pro.2.0 (TikTok)",
             winnerCount: 1
         },
 
@@ -243,17 +243,17 @@ window.ADVENT = {
             tiktok: "",
             instagram: "",
             question: "",
-            winner: "",
+            winner: "@fos2826 (Youtube)",
             winnerCount: 1
         },
 
         // DÍA 23
         23: {
             prize: "Skin Gigi Otoñal",
-            youtube: "",
-            tiktok: "",
-            instagram: "",
-            question: "",
+            youtube: "https://youtube.com/shorts/b4Zc08rezVQ?si=NCat0CZrTbB-gEJf",
+            tiktok: "https://www.tiktok.com/@anxanwoman/video/7722461471778655510?is_from_webapp=1&sender_device=pc&web_id=7489825362982880790",
+            instagram: "https://www.instagram.com/share/EMnHUG5fV",
+            question: "¿Cuántos Brawlers tienes?",
             winner: "",
             winnerCount: 1
         },
